@@ -1,8 +1,0 @@
-* [Home](Home)
-* [1 Sensys](1-Sensys)
-* [2 Build and Installation Guide](2-Build-and-Installation-Guide)
-* [3 Sensys User Guide](3-Sensys-User-Guide)
-* [4 Developer Guide](4-Developer-Guide)
-* [5 Testing](5-Testing)
-* [Appendix](Appendix)
-* [ReleaseNotes](ReleaseNotes)
